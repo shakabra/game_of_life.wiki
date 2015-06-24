@@ -1,5 +1,5 @@
 ####Todo
-- [ ] Modify the _initialize_ function to accept a sequence of blanks, newlines, and \<some character\> to setup the game.
+- [ ] Modify the _initialize_ function to accept a sequence of blanks, newlines, and `x` to setup the game.
 
 - [ ] Add a feature to the _initialize_ function so that it can, at a user's option, either read the configuration from a file or accept input from the keyboard.
   * The first line of a configuration file will be a comment with the configuration name.
